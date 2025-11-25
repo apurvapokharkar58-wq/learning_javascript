@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>var_let_const</title>
+</head>
+<body>
+    <script>
+        var fname="Apurva"; //global scope
+        var fname="Hitesh" //reassign 
+        fname="Atharv";  //re-declare
+        document.write(fname);
+
+        let lname = "Pokharkar"; // functional or block scope 
+        // let lname = "Kumbhar";  // reassign not allowed
+        lname = "Patil"; //re-declare
+        document.write(lname);
+
+        const cname = "TCS"; //  functional or block scope 
+        // const cname ="Cognizant"; // reassign not allowed
+        //cname = "FCT";
+        document.write(cname);
+    </script>
+     <br><br>
+    <script>
+        function example(){
+            var x=1; //function scope
+            let y=2; // block scope
+            const z=3; // block scope
+            if(true){
+            var x=10; // function scope
+            let y=20; // block scope
+            const z=30; //block scope
+            document.write("x:" + x +"<br>");
+            document.write("y:" + y +"<br>");
+            document.write("z:" + z +"<br><br>"); // 10 20 30 
+            }
+            document.write("x:" + x +"<br>");
+            document.write("y:" + y +"<br>");
+            document.write("z:" + z +"<br><br>"); //10 2 3
+        }
+        example();
+    </script>
+</body>
+</html>
