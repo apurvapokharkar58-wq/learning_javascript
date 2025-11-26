@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator</title>
+</head>
+<body>
+    <script>
+        // arithmetic operator +,-,*,/,**,%,++
+
+        var a = 10;
+        var b = 20;
+        var c = a + b;  //30
+        var d = a - b;
+        var e = a * b;
+        c++;
+        c--;
+        c++;
+        c--;
+        c++;
+        c++;
+        c++;
+        document.write(c + "<br>");
+        document.write(d + "<br>");
+        document.write(e);
+    </script>
+<hr>
+    <script>
+        // Assignment Operator =,+=,-=,==,etc
+        var x = 5;
+        var y = 10;
+        // x = x + y;
+        x+=y;
+        document.write(x + "<br>");
+    </script>
+<hr>
+    <script>
+        // comparison operator <,>,<=,>=,==,!=,===;
+        var p = 25;
+        var q = 15;
+        if(p==q){
+            document.write("Its True");
+        }else{
+            document.write("Its False" + "<br>")
+        }
+        if(p<=q){
+            document.write("Its True");
+        }else{
+            document.write("Its False")
+        }
+    </script>
+<hr>
+    <script>
+      //  logical operator= &&, ||, !;
+      var age = 17;
+      if(age>=18 && age<=100){
+        document.write("Eligible for vote");
+      }else{
+        document.write("Not Eligible for vote" + "<br>")
+      }
+      var day = "Monday";
+      if(day === "Saturday"  || day === "Sunday"){
+        document.write("Its Weekend");
+      }else{
+        document.write("Its Weekdays" + "<br>");
+      }
+      var a = 10;
+      var b = 20;
+      if( a == b || a!=b){
+        document.write("Right Equation");
+      }else{
+        document.write("Wrong Equation");
+      }
+    </script>
+<hr>
+    <script>
+        var myage = 17;
+        let elegibility = (myage>=18) ? "Eligible for vote" : "Not Eligible for Vote";
+        document.write(elegibility + "<br>");
+    </script>
+    
+</body>
+</html>
